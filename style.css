@@ -1,0 +1,100 @@
+/* Basic Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #0f172a; 
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Form Card */
+.auth-card {
+    background-color: #1e293b; 
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    border: 1px solid #334155;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #22d3ee; 
+}
+
+/* Layout */
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.group {
+    flex: 1;
+    margin-bottom: 15px;
+}
+
+/* Inputs & Labels */
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #94a3b8;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #475569;
+    background-color: #0f172a;
+    color: white;
+}
+
+input:focus {
+    outline: 2px solid #22d3ee;
+    border-color: transparent;
+}
+
+/* Button */
+.main-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #22d3ee;
+    color: #0f172a;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.main-btn:hover {
+    background-color: #06b6d4;
+}
+
+/* Links */
+.footer-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+a {
+    color: #22d3ee;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
